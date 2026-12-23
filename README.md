@@ -1,4 +1,4 @@
-# Code for "Too Narrow to Spread: Shortcut Detectability and Geodesic Repair in Geometric Graphs via Threshold Cascades"
+# Code for "Phase Transitions in Shortcut Detection: Threshold Cascades and the Repair of Geodesic Distances"
 
 Python 3.10; numpy, scipy, pandas, scikit-learn, Pillow; umap-learn (Section 6.5); POT, networkx, networkit, GraphRicciCurvature 0.4.5 (ORC-ManL runs).
 
